@@ -1,0 +1,452 @@
+body{
+  font-family: "Poppins", Arial, sans-serif;
+}
+body p{
+   color:rgb(0, 0, 0);
+  font-family: "Poppins", Arial, sans-serif;
+  font-optical-sizing: auto;
+  font-weight:  400;
+  font-style: normal;
+  
+}
+.cabecalho{
+    background-color: rgb(27, 96, 224);
+   height: 140px;
+   display: flex;
+   align-items: center;
+   
+}
+.cabecalho a{
+    font-size: 50px;
+    color: rgb(227, 221, 238);
+    line-height: 140px;
+    margin-left: 60px;
+}
+.menu{
+    background-color: rgb(75, 111, 179);
+   height: 25px;
+position: sticky;
+  top: 0px;
+            padding: 20px;
+}
+.menu a{
+    color: black;
+    line-height: 25px;
+    margin-left: 110px;
+
+}
+.corpo {
+    background:linear-gradient(rgb(0, 0, 0),rgb(20, 37, 39),rgb(39, 11, 43));
+    height: 100%;
+    padding: 100px;
+}
+.branco{
+    background-color: whitesmoke;
+    width: 100%;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 15px;
+}
+.sobre{
+    display: block;
+}
+.carrocel{
+    overflow: hidden;
+}
+.faixa{
+    display: flex;
+}
+.slide{
+    flex: 0 0 33.3333%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+.slide img{
+    width: 100%;
+    height: 450px;
+    border-radius: 20px;
+    display: block;
+}
+.fundoCarrocel{
+    background-color: rgb(117, 62, 113);
+    height: 100%;
+    width: 100%;
+    padding: 5px 10px 5px 10px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+}
+.branco p{
+     color: black;
+     font-size:large;
+     font-style: italic;
+}
+.branco a{
+    font-size: 40px;
+}
+/* Usando Lista para criar o menu */
+  .horizontal{
+        /* gruda no topo da tela quando chega  */
+            position: sticky;
+          background: linear-gradient(rgb(68, 0, 255),rgb(50, 42, 165));
+            color: rgb(0, 0, 0);
+            /* onde a div deve ficar fixa - no topo  da pagina */
+            top: 0px;
+            list-style-type: none;
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        }
+        .horizontal li{
+            float: left;
+        }
+        .horizontal li a{
+            color: rgb(255, 255, 255);
+            padding: 20px 70px;/* 20 px cima e abaixo -10px esquerda e direita */
+            display: inline-block;
+        }
+        .horizontal li a:hover{
+            background-color: rgb(10, 20, 100);
+             cursor: pointer;
+             font-size: medium;
+        }
+
+
+.produto {
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: Arial;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+}
+.produto img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.produto h3 {
+    font-size: 14px;
+    font-weight: normal;
+    margin: 5px;
+}
+
+.desconto {
+    background: #d90032;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.preco {
+    font-size: 17px;
+    margin: 5px;
+}
+@media (max-width: 1000px){
+    .branco{ grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Pesquisa, perfil e carrinho no cabeçalho */
+.pesquisa{
+    display: flex;
+    flex: 1;
+    max-width: 450px;
+    min-width: 0;
+    margin-left: 60px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+}
+.pesquisa:focus-within{
+    outline: 3px solid rgb(227, 221, 238);
+}
+.pesquisa input{
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+}
+.pesquisa button{
+    border: none;
+    background: none;
+    padding: 0 18px;
+    color: rgb(27, 96, 224);
+    cursor: pointer;
+}
+.icones{
+    display: flex;
+    gap: 25px;
+    margin-left: auto;
+    padding-right: 40px;
+}
+.cabecalho .icone{
+    border: none;
+    background: none;
+    padding: 0;
+    color: rgb(227, 221, 238);
+    cursor: pointer;
+}
+.cabecalho .icone:hover{
+    color: white;
+}
+
+/* Botão comprar */
+.comprar{
+    display: block;
+    width: calc(100% - 10px);
+    margin: 5px;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background: rgb(27, 96, 224);
+    color: white;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+.comprar:hover{
+    background: rgb(10, 20, 100);
+}
+
+/* Rodapé */
+.rodape{
+    margin: 0 -8px -8px;
+    font-family: "Poppins", Arial, sans-serif;
+    color: white;
+}
+.rodape a{
+    color: rgb(221, 221, 240);
+    text-decoration: none;
+}
+.rodape a:hover{
+    text-decoration: underline;
+}
+.rodape .voltar{
+    display: block;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    background: rgb(50, 42, 165);
+    color: white;
+}
+.rodape-links{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+    padding: 50px 20px;
+    background: rgb(22, 20, 80);
+}
+.coluna{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 150px;
+}
+.coluna h4{
+    margin: 0 0 6px;
+    font-size: 16px;
+}
+.coluna a{
+    font-size: 14px;
+}
+.rodape-marca{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: rgb(22, 20, 80);
+    border-top: 1px solid rgb(60, 55, 130);
+    font-size: 20px;
+    font-weight: 600;
+}
+.rodape-marca img{
+    border-radius: 50%;
+}
+.pais{
+    border: 1px solid rgb(120, 115, 190);
+    border-radius: 4px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 400;
+}
+.rodape-final{
+    background: rgb(8, 8, 28);
+    text-align: center;
+    padding: 20px 20px 40px;
+    font-size: 12px;
+}
+.rodape-final p{
+    margin: 6px 0;
+    color: white;
+}
+.rodape-final .pequeno{
+    color: rgb(150, 150, 180);
+    margin-top: 25px;
+}
+.rodape-final a{
+    padding: 0 6px;
+}
+
+/* Ícones do cabeçalho agora são links */
+.cabecalho .icone{
+    display: block;
+    margin-left: 0;
+    line-height: 0;
+}
+
+/* Botão comprar como link */
+a.comprar{
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+}
+.comprar.secundario{
+    background: white;
+    color: rgb(27, 96, 224);
+    border: 2px solid rgb(27, 96, 224);
+}
+.comprar.secundario:hover{
+    background: rgb(230, 238, 255);
+}
+
+/* Página de perfil */
+.formulario{
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.formulario label{
+    display: block;
+    margin: 15px 0 5px;
+    font-size: 14px;
+}
+.formulario input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 15px;
+}
+.botoes-form{
+    margin-top: 25px;
+}
+.botoes-form .comprar{
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    font-size: 16px;
+}
+
+/* Página do carrinho */
+.carrinho{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.itens{
+    flex: 2;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.item{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+.item img{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+.item-info h3{
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+.item-info p{
+    margin: 3px 0;
+}
+.resumo{
+    flex: 1;
+    min-width: 240px;
+    align-self: flex-start;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+.resumo h3{
+    margin-top: 0;
+}
+.resumo .total{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.resumo .comprar{
+    margin: 8px 0;
+    padding: 12px;
+    width: 100%;
+}
+
+/* Carrinho vazio e cálculo de frete */
+.vazio{
+    background: white;
+    border: 2px dashed #bbb;
+    border-radius: 10px;
+    padding: 50px 20px;
+    text-align: center;
+}
+.vazio h3{
+    margin: 0 0 10px;
+}
+.vazio p{
+    margin: 0;
+}
+.frete{
+    display: flex;
+    gap: 8px;
+    margin: 8px 0 15px;
+}
+.frete input{
+    flex: 1;
+    min-width: 0;
+    padding: 6px 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+}
+.calcular{
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: rgb(27, 96, 224);
+    color: white;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+.calcular:hover{
+    background: rgb(10, 20, 100);
+}
+
+/* botão sempre no fim do cartão */
+.produto .comprar{
+    margin-top: auto;
+}
